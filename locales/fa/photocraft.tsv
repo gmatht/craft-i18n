@@ -2553,6 +2553,7 @@
 	Text frame	قاب متن
 	Text on path	متن روی مسیر
 	Text outline	ضربه متن
+	Text Effects	افکت‌های متن
 	Texture Each Tip	بافت برای هر نوک
 	Textures	بافت‌ها
 	Thai	تایلندی
@@ -2968,6 +2969,7 @@
 	Butt / Flat	صاف / تخت
 	Button Mode	حالت دکمه
 	Button Mode On	حالت دکمه روشن
+	Buttons	دکمه‌ها
 	CMYK Sliders	لغزنده‌های CMYK
 	CMYK Spectrum	طیف CMYK
 	CPU (no GPU acceleration)	CPU (بدون شتاب GPU)
@@ -5350,6 +5352,7 @@ unit	{n} TiB	{n} تیبی‌بایت
 @id	filter.sharpen.sharpen	وضوح
 @id	layer.layerMask.apply	اعمال
 @id	select.all	انتخاب همه
+@id	actions.empty	دنباله‌ای از ویرایش‌ها را ضبط کنید، سپس آن را روی هر سندی اجرا کنید.
 	+ Group	+ گروه
 	+ Rule	+ قانون
 	0 picks a free port; AI apps find it by themselves	۰ یک درگاه آزاد برمی‌گزیند؛ برنامه‌های AI خودشان آن را می‌یابند
